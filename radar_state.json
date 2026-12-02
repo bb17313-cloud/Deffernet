@@ -1,39 +1,6 @@
 {
-  "date": "2026-12-01",
-  "last_summary_tickers": {
-    "Pre-Market": [
-      "JEM",
-      "LICN",
-      "MEDS",
-      "PCVX",
-      "TDIC",
-      "CBRS",
-      "BRAI",
-      "CYPH",
-      "MSTR",
-      "DKI",
-      "ASST",
-      "QNC",
-      "MOBX",
-      "TWG",
-      "PURR",
-      "BMNR",
-      "COIN",
-      "CRCL",
-      "HOOD",
-      "SBET",
-      "BE",
-      "DFDV",
-      "MKDW",
-      "ABTC",
-      "CRML",
-      "GLXY",
-      "FCEL",
-      "XBIT",
-      "BTDR",
-      "FWDI"
-    ]
-  },
-  "was_open": true,
+  "date": "2026-12-02",
+  "last_summary_tickers": {},
+  "was_open": false,
   "last_open_session": null
 }
